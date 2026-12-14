@@ -45,12 +45,9 @@ Python-first ML stack with focus on reproducibility and deployment:
 - [segformer-vs-unet](https://github.com/Antaun/segformer-vs-unet) — Comparison of U-Net with a ResNet-50 encoder and SegFormer-B2 / MiT-B2 for semantic segmentation on the LoveDA dataset.
 - [asrs-copilot](https://github.com/Antaun/asrs-copilot) — ASRS Copilot: NLP-based aviation safety triage and similar-incident retrieval prototype for exploring incident narratives and supporting safety analysis.
 - [resnet-practice](https://github.com/Antaun/resnet-practice) — Hands-on ResNet experiments and deep learning practice focused on model building, training workflows, and architecture exploration.
-- [ai-project-template](https://github.com/Antaun/ai-project-template) — Cookiecutter-style ML project template for reproducible experiments, configuration-driven pipelines, and clean project scaffolding.
 - [We-Talk](https://github.com/Antaun/We-Talk) — Real-time chat application built with Node.js, Express, and Socket.IO, including a responsive front-end and deployment configuration.
 - [Sleep-Lab](https://github.com/Antaun/Sleep-Lab) — Sleep-monitoring system for smart homes and LG webOS devices built with React and Enact.js.
 - [Music-Genre-Classification](https://github.com/Antaun/Music-Genre-Classification) — CNN-based music genre classifier using MFCC features from audio and the GTZAN dataset.
-- [Data-Science](https://github.com/Antaun/Data-Science) — Collection of data-science projects, notebooks, and experiments spanning analysis and ML workflows.
-- [Python-Projects](https://github.com/Antaun/Python-Projects) — Miscellaneous Python examples and short projects covering core coding patterns and model experimentation.
 
 ---
 
